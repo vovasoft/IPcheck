@@ -1,0 +1,14 @@
+# 网络检测配置文件
+# 格式: IP地址:端口 (端口可选)
+
+# 示例服务器
+192.168.1.1:80
+192.168.1.1:443
+192.168.1.2:22
+8.8.8.8:53
+
+http://baidu.com
+
+# 带协议和路径的URL(用于curl测试)
+https://api.example.com/health
+http://web.example.com:8080/status
