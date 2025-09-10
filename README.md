@@ -13,7 +13,7 @@
 1. **克隆仓库**
 
    ```bash
-   git clone https://github.com/yourusername/IPcheck.git
+   git clone https://github.com/vovasoft/IPcheck.git
    cd IPcheck
    ```
 
@@ -38,10 +38,13 @@
 3. **运行脚本**
 
    ```bash
-   chmod +x IPcheck.sh
-   ./IPcheck.sh <ping|curl|telnet>
+   chmod +x network_check.sh
+   
+   ./network_check.sh ping
+   ./network_check.sh curl
+   ./network_check.sh telnet
    ```
-
+   
    选择 `ping`、`curl` 或 `telnet` 作为检测方法。
 
 ## 注意事项
